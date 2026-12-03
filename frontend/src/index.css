@@ -1,6 +1,32 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/* Jagged page edges belong to the home page bounds, not the projects panel. */
+.home-page {
+  position: relative;
+}
+
+.home-page::before,
+.home-page::after {
+  --page-edge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='32' viewBox='0 0 600 32'%3E%3Cpath d='M0 11 L11 20 23 6 31 16 44 8 56 10 68 5 87 17 94 2 98 10 112 11 117 3 125 16 138 16 150 11 173 20 177 16 182 15 194 3 221 2 235 18 246 17 261 19 267 11 271 4 276 3 289 13 296 14 307 16 319 13 332 7 343 11 353 8 367 12 381 17 391 10 415 18 424 2 437 16 443 20 458 17 466 11 476 16 480 3 493 10 506 15 521 14 534 14 542 2 556 9 567 7 581 11 586 4 600 11 V32 H0 Z'/%3C/svg%3E");
+  content: "";
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  width: 100vw;
+  height: 32px;
+  transform: translateX(-50%);
+  background: #0d0d0d;
+  -webkit-mask: var(--page-edge) left top / 600px 32px repeat-x;
+  mask: var(--page-edge) left top / 600px 32px repeat-x;
+  pointer-events: none;
+}
+
+.home-page::before { top: 0; }
+.home-page::after { bottom: 0; transform: translateX(-50%) scaleY(-1); }
+.home-page::before,
+.home-page::after { display: none; }
+
 /* =============================
    🧠 Font Imports
 ============================= */
@@ -217,6 +243,7 @@
 html {
   scrollbar-gutter: stable;
   overflow-y: scroll;
+  overflow-x: clip;
   scrollbar-width: thin;
   scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }

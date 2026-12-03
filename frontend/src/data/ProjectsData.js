@@ -168,4 +168,36 @@ export const ProjectsData = [
       { name: "CSS", Icon: FaCss3Alt, color: "#2965F1" },
     ],
   },
+  {
+    id: 6,
+    title: "Interactive Demo",
+    timeline: "Demo project",
+    role: "Frontend Developer",
+    team: "Personal project",
+    isComplete: true,
+    status: "Demo",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    description:
+      "A sample dashboard demo exploring clear data visualization and responsive interface design.",
+    fullDescription:
+      "This demo project showcases a responsive dashboard concept with summary cards, data visualizations, and a clean navigation layout. It is included as a portfolio demo entry to show how an additional project appears in the scroll-driven showcase.",
+    keyChallenges: [
+      "Presenting sample information in a clear dashboard layout.",
+      "Keeping the interface readable across screen sizes.",
+      "Creating a consistent visual hierarchy for key metrics.",
+    ],
+    learnings: [
+      "Practiced responsive dashboard composition.",
+      "Explored visual hierarchy for data-heavy screens.",
+      "Refined reusable UI patterns for project showcases.",
+    ],
+    website: "#",
+    github: "#",
+    techStack: [
+      { name: "React", Icon: FaReact, color: "#61DAFB" },
+      { name: "Tailwind CSS", Icon: SiTailwindcss, color: "#38B2AC" },
+      { name: "JavaScript", Icon: FaJs, color: "#F7DF1E" },
+    ],
+  },
 ];

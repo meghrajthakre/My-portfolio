@@ -14,14 +14,14 @@ const HomeBook = lazy(() => import("../components/Ui/Layouts/HomeBook"));
 
 const Home = () => {
   return (
-    <div className="max-w-3xl m-auto px-8">
+    <div className="home-page max-w-3xl m-auto px-8">
       <Introduction />
       <ScrollReveal>
         <Suspense fallback={<GitHubActivitySkeleton section />}>
           <HomeGitHub />
         </Suspense>
       </ScrollReveal>
-      <ScrollReveal><HomeProjects /></ScrollReveal>
+      <HomeProjects />
       <InfiniteSlider />
 
       {/* 🔹 Lazy-loaded sections */}
