@@ -23,6 +23,7 @@ export const ProjectsData = [
     status: 'All Systems Operational',
     image:
       "https://images.unsplash.com/photo-1762127488978-6cdd28deb884?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+    video: "/videos/study-platform.mp4",
     description:
       "An interactive study platform offering notes, quizzes, flashcards, and AI assistance for students.",
     fullDescription:
@@ -57,6 +58,7 @@ export const ProjectsData = [
 
     image:
       "https://images.unsplash.com/photo-1534081333815-ae5019106622?auto=format&fit=crop&w=800&q=60",
+    video: "/videos/weather-app.mp4",
     description:
       "Live weather tracking app using OpenWeather API with search and temperature graph.",
     fullDescription:
@@ -87,6 +89,7 @@ export const ProjectsData = [
     status: 'All Systems Operational',
     image:
       "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60",
+    video: "/videos/portfolio.mp4",
     description:
       "Personal portfolio built with React, showcasing projects and interactive animations using Framer Motion.",
     fullDescription:
@@ -117,6 +120,7 @@ export const ProjectsData = [
     status: 'All Systems Operational',
     image:
       "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=60",
+    video: "/videos/mern-dashboard.mp4",
     description:
       "A full-stack admin dashboard with charts, authentication, and CRUD APIs built using the MERN stack.",
     fullDescription:
@@ -146,6 +150,7 @@ export const ProjectsData = [
     isComplete: false,
     image:
       "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=60",
+    video: "/videos/code-editor.mp4",
     description:
       "A browser-based code editor built inside a Windows 11-style web OS interface.",
     fullDescription:
@@ -178,6 +183,7 @@ export const ProjectsData = [
     status: "Demo",
     image:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    video: "/videos/interactive-demo.mp4",
     description:
       "A sample dashboard demo exploring clear data visualization and responsive interface design.",
     fullDescription:
